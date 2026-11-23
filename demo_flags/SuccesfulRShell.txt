@@ -1,0 +1,17 @@
+#####################################################################
+###   FLAG CAPTURED -  ACHIEVED             					  ###
+#####################################################################
+
+  reaching this file from the C2 means the
+  full attack chain succeeded:
+
+   [1] wireless/lan discovery .............. subnet sweep 10.99.0.0/24
+   [2] initial foothold .................... telnet weak-credential login
+   [3] self-copy (worm spread) ............. HTTP payload fetch :8899
+   [4] secondary exploit ................... vsftpd 2.3.4 backdoor -> root
+   [5] callback channel .................... reverse shell -> C2 :4444
+   [6] remote command execution ............ THIS FILE READ VIA RSHELL
+
+#####################################################################
+# 																	#
+#####################################################################

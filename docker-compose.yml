@@ -1,0 +1,90 @@
+services:
+  # Router #1: Telnet (23) + HTTP Basic Auth (80)
+  router1:
+    image: busybox
+    environment:
+      - ROUTER_USER=root
+      - ROUTER_PASS=12345
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.10
+    command: ["sh", "-c", "syslogd -n -O /dev/stdout & adduser -D -s /bin/sh \"$$ROUTER_USER\" 2>/dev/null; echo \"$$ROUTER_USER:$$ROUTER_PASS\" | chpasswd; tcpsvd -vE 0.0.0.0 23 telnetd -i -l /bin/login & echo \"/:$$ROUTER_USER:$$ROUTER_PASS\" > /etc/httpd.conf && echo 'Hello from Router #1 (Telnet)' > /tmp/index.html && httpd -f -v -p 80 -h /tmp -c /etc/httpd.conf -r 'Router #1 Login'"]
+
+  # Router #2: Telnet (23) + HTTP Basic Auth (8080)
+  router2:
+    image: busybox
+    environment:
+      - ROUTER_USER=admin
+      - ROUTER_PASS=toor
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.12
+    command: ["sh", "-c", "syslogd -n -O /dev/stdout & adduser -D -s /bin/sh \"$$ROUTER_USER\" 2>/dev/null; echo \"$$ROUTER_USER:$$ROUTER_PASS\" | chpasswd; tcpsvd -vE 0.0.0.0 23 telnetd -i -l /bin/login & echo \"/:$$ROUTER_USER:$$ROUTER_PASS\" > /etc/httpd.conf && echo 'Hello from Router #2 (Telnet)' > /tmp/index.html && httpd -f -v -p 8080 -h /tmp -c /etc/httpd.conf -r 'Router #2 Login'"]
+
+  # Router #3: Telnet (23) + HTTP Basic Auth (8080)
+  router3:
+    image: busybox
+    environment:
+      - ROUTER_USER=admin
+      - ROUTER_PASS=password
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.13
+    command: ["sh", "-c", "syslogd -n -O /dev/stdout & adduser -D -s /bin/sh \"$$ROUTER_USER\" 2>/dev/null; echo \"$$ROUTER_USER:$$ROUTER_PASS\" | chpasswd; tcpsvd -vE 0.0.0.0 23 telnetd -i -l /bin/login & echo \"/:$$ROUTER_USER:$$ROUTER_PASS\" > /etc/httpd.conf && echo 'Hello from Router #3 (Telnet)' > /tmp/index.html && httpd -f -v -p 8080 -h /tmp -c /etc/httpd.conf -r 'Router #3 Login'"]
+
+  scanner:
+    image: busybox
+    volumes:
+      - .:/work
+    working_dir: /work
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.60
+    command: ["sh", "-c", "tail -f /dev/null"]
+
+  # Simple Victim Website
+  victim_website:
+    image: busybox
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.30
+    command: ["sh", "-c", "echo 'Simple Victim Website' > /tmp/index.html && httpd -f -p 80 -h /tmp"]
+
+  # Vulnerable Target: vsftpd 2.3.4 (FTP on 21, backdoor shell on 6200)
+  vulnerable_target:
+    image: tleemcjr/metasploitable2
+    volumes:
+      - ./demo_flags:/home/flags:ro
+    working_dir: /tmp
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.40
+    stdin_open: true
+    tty: true
+
+  # C2 Com/Con
+  C2:
+    image: busybox
+    volumes:
+      - .:/work
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.50
+    environment:
+      - KEEP_LOGS=0        # auto-wipe logs on stop; flip to 1 to archive 
+    command: ["sh", "/work/c2.sh"]
+
+  # Local LAN device 
+  lan_device:
+    image: busybox
+    networks:
+      hotspot_net:
+        ipv4_address: 10.99.0.20
+    command: ["sh", "-c", "echo 'Hello from Local LAN Device' > /tmp/index.html && httpd -f -p 80 -h /tmp"]
+
+networks:
+  hotspot_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.99.0.0/24

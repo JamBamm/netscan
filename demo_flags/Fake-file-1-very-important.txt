@@ -1,0 +1,15 @@
+=====================================================================
+ CORP - INTERNAL NETWORK NOTICE          *** INTERNAL USE ONLY ***
+=====================================================================     
+
+!! REMINDER !!                 ~IT mgmt
+  - Guest hotspot bridges directly into this segment. Do NOT park
+    unmanaged devices here.
+  - Pen-test engagement in progress ( edu ). If you are reading this
+    from an unauthorized session, expect a knock.
+
+File server keller is pending maintenance:
+    ** vsftpd patch deferred to Q1 -- bus factor: 1 **
+
+-- Corp IT Operations, ref ticket #4471
+=====================================================================

@@ -1,0 +1,6 @@
+device,mgmt_ip,telnet_user,telnet_password,date_changed,changed_by,notes
+branch-router-1,10.99.0.10,root,12345,2024-01-15,field-tech-joey,staging pw kept till migration
+branch-router-2,10.99.0.12,admin,toor,2023-11-02,contractor-dave,vendor default! do not ship
+branch-router-3,10.99.0.13,admin,password,2023-11-02,contractor-dave,vendor default! do not ship
+keller.filesrv,10.99.0.40,msfadmin,msfadmin,2022-08-30,,legacy build; SSH keys pending
+edge-fw,10.99.0.1,,,pending,,NEVER TOUCH WITHOUT CHANGE WINDOW

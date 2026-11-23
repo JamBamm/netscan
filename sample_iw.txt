@@ -1,0 +1,37 @@
+BSS 84:16:f9:12:34:56(on wlan0)
+	freq: 2437
+	capability: ESS Privacy ShortPreamble ShortSlotTime (0x0431)
+	signal: -48.00 dBm
+	SSID: Campus_Lab_2G
+	DS Parameter set: channel 6
+	RSN:	 * Version: 1
+		 * Authentication suites: PSK
+
+BSS 10:fe:ed:aa:bb:cc(on wlan0)
+	freq: 5180
+	capability: ESS Privacy (0x0011)
+	signal: -63.00 dBm
+	SSID: Coffee Shop 5G
+	RSN:	 * Version: 1
+		 * Authentication suites: PSK SAE
+
+BSS aa:bb:cc:dd:ee:ff(on wlan0)
+	freq: 2412
+	capability: ESS (0x0401)
+	signal: -71.00 dBm
+	SSID: Guest_Open_WiFi
+	DS Parameter set: channel 1
+
+BSS 02:11:22:33:44:55(on wlan0)
+	freq: 2462
+	capability: ESS Privacy (0x0411)
+	signal: -82.00 dBm
+	SSID: 
+	DS Parameter set: channel 11
+	WPA:	 * Version: 1
+	RSN:	 * Version: 1
+
+BSS 84:16:f9:12:34:56(on wlan0)
+	freq: 2437
+	signal: -49.00 dBm
+	SSID: Campus_Lab_2G

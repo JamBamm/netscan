@@ -1,0 +1,5 @@
+# .gitattributes
+*.sh text eol=lf
+*.txt text eol=lf
+*.log text eol=lf
+docker-compose.yml text eol=lf

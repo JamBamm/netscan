@@ -1,0 +1,592 @@
+﻿timestamp,object,message
+2026-11-23T04:48:52.649Z,netscan/C2,[C2] httpd:8899  irc:5000  shell:4444  keep_logs:0
+2026-11-23T04:48:52.960Z,netscan/router2,Nov 23 04:48:52 1734cf802825 syslog.info syslogd started: BusyBox v1.38.0
+2026-11-23T04:48:52.989Z,netscan/router2,chpasswd: password for 'admin' changed
+2026-11-23T04:48:52.989Z,netscan/router2,Nov 23 04:48:52 1734cf802825 user.info chpasswd: password for 'admin' changed
+2026-11-23T04:48:52.990Z,netscan/router2,"tcpsvd: listening on 0.0.0.0:23, starting"
+2026-11-23T04:48:53.124Z,netscan/router3,Nov 23 04:48:53 3d00ba540ed1 syslog.info syslogd started: BusyBox v1.38.0
+2026-11-23T04:48:53.149Z,netscan/router3,chpasswd: password for 'admin' changed
+2026-11-23T04:48:53.150Z,netscan/router3,Nov 23 04:48:53 3d00ba540ed1 user.info chpasswd: password for 'admin' changed
+2026-11-23T04:48:53.151Z,netscan/router3,"tcpsvd: listening on 0.0.0.0:23, starting"
+2026-11-23T04:48:53.397Z,netscan/router1,Nov 23 04:48:53 a7c1b0328d4d syslog.info syslogd started: BusyBox v1.38.0
+2026-11-23T04:48:53.407Z,netscan/router1,chpasswd: password for 'root' changed
+2026-11-23T04:48:53.407Z,netscan/router1,Nov 23 04:48:53 a7c1b0328d4d user.info chpasswd: password for 'root' changed
+2026-11-23T04:48:53.408Z,netscan/router1,"tcpsvd: listening on 0.0.0.0:23, starting"
+2026-11-23T04:48:53.595Z,netscan/vulnerable_target," * Starting web server apache2       [80G apache2: Could not reliably determine the server's fully qualified domain name, using 10.99.0.40 for ServerName"
+2026-11-23T04:48:53.603Z,netscan/vulnerable_target,
+2026-11-23T04:48:53.603Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:53.623Z,netscan/vulnerable_target, * Starting deferred execution scheduler atd       [80G 
+2026-11-23T04:48:53.623Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:53.643Z,netscan/vulnerable_target, * Starting periodic command scheduler crond       [80G 
+2026-11-23T04:48:53.643Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:53.654Z,netscan/vulnerable_target,Starting distccd
+2026-11-23T04:48:54.714Z,netscan/vulnerable_target, * Starting MySQL database server mysqld       [80G 
+2026-11-23T04:48:54.714Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:54.731Z,netscan/vulnerable_target," * Checking for corrupt, not cleanly closed and upgrade needing tables."
+2026-11-23T04:48:54.780Z,netscan/vulnerable_target, * Configuring network interfaces...       [80G 
+2026-11-23T04:48:54.780Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:54.809Z,netscan/vulnerable_target, * Starting portmap daemon...       [80G 
+2026-11-23T04:48:54.809Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:55.935Z,netscan/vulnerable_target, * Starting Postfix Mail Transport Agent postfix       [80G 
+2026-11-23T04:48:55.935Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.105Z,netscan/vulnerable_target, * Starting PostgreSQL 8.3 database server       [80G 
+2026-11-23T04:48:58.105Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.146Z,netscan/vulnerable_target, * Starting ftp server proftpd       [80G 
+2026-11-23T04:48:58.146Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.201Z,netscan/vulnerable_target,Starting Samba daemons: nmbd smbd.
+2026-11-23T04:48:58.334Z,netscan/vulnerable_target,Starting network management services: snmpd.
+2026-11-23T04:48:58.365Z,netscan/vulnerable_target, * Starting OpenBSD Secure Shell server sshd       [80G 
+2026-11-23T04:48:58.365Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.381Z,netscan/vulnerable_target,snmpd[687]: error finding row index in _ifXTable_container_row_restore
+2026-11-23T04:48:58.381Z,netscan/vulnerable_target,
+2026-11-23T04:48:58.381Z,netscan/vulnerable_target,
+2026-11-23T04:48:58.536Z,netscan/vulnerable_target, * Starting system log daemon...       [80G 
+2026-11-23T04:48:58.536Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.594Z,netscan/vulnerable_target, * Starting Tomcat servlet engine tomcat5.5       [80G 
+2026-11-23T04:48:58.594Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.613Z,netscan/vulnerable_target, * Starting internet superserver xinetd       [80G 
+2026-11-23T04:48:58.613Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.651Z,netscan/vulnerable_target, * Doing Wacom setup...       [80G cat: */id: No such file or directory
+2026-11-23T04:48:58.652Z,netscan/vulnerable_target,
+2026-11-23T04:48:58.652Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:58.661Z,netscan/vulnerable_target, * Running local boot scripts (/etc/rc.local)       [80G nohup: appending output to `nohup.out'
+2026-11-23T04:48:58.662Z,netscan/vulnerable_target,nohup: appending output to `nohup.out'
+2026-11-23T04:48:58.663Z,netscan/vulnerable_target,
+2026-11-23T04:48:58.663Z,netscan/vulnerable_target,[74G[ OK ]
+2026-11-23T04:48:59.601Z,netscan/scanner,Starting..
+2026-11-23T04:49:12.663Z,netscan/router1,tcpsvd: start 12 10.99.0.10:23-10.99.0.60:39641
+2026-11-23T04:49:12.663Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:12.663Z,netscan/router2,tcpsvd: start 13 10.99.0.12:23-10.99.0.60:39871
+2026-11-23T04:49:12.663Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:12.664Z,netscan/router3,tcpsvd: start 13 10.99.0.13:23-10.99.0.60:36225
+2026-11-23T04:49:12.664Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:12.681Z,netscan/scanner,"'=== [1/5] Local Wi-Fi Access Points ==="
+2026-11-23T04:49:12.681Z,netscan/scanner,84:16:f9:12:34:56|-48.00|Campus_Lab_2G
+2026-11-23T04:49:12.681Z,netscan/scanner,10:fe:ed:aa:bb:cc|-63.00|Coffee Shop 5G
+2026-11-23T04:49:12.681Z,netscan/scanner,aa:bb:cc:dd:ee:ff|-71.00|Guest_Open_WiFi
+2026-11-23T04:49:12.681Z,netscan/scanner,02:11:22:33:44:55|-82.00|(hidden)
+2026-11-23T04:49:12.681Z,netscan/scanner,
+2026-11-23T04:49:12.681Z,netscan/scanner,"'=== [2/5] Active Network Hosts (Self: 10.99.0.60) ==="
+2026-11-23T04:49:12.681Z,netscan/scanner,Scanning 10.99.0.1 - 10.99.0.254...
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.10|b2:ff:e5:1d:f7:fa|23 80
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.12|26:c7:48:8f:3f:de|23 8080
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.13|9a:cb:19:12:13:a0|23 8080
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.1|f2:c1:d5:5d:10:76|none
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.20|46:a5:3c:22:5c:23|80
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.30|0a:69:45:41:20:86|80
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.40|c6:a6:ad:c2:ec:17|21 22 23 25 80
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.50|46:1d:61:a7:09:6f|5000 8899
+2026-11-23T04:49:12.681Z,netscan/scanner,10.99.0.60|(self)|none
+2026-11-23T04:49:12.682Z,netscan/scanner,"'=== [3/5] worm layer ==="
+2026-11-23T04:49:12.684Z,netscan/scanner,"'=== [4/5] rvshell layer ==="
+2026-11-23T04:49:12.684Z,netscan/router3,tcpsvd: end 13 exit 0
+2026-11-23T04:49:12.684Z,netscan/router2,tcpsvd: end 13 exit 0
+2026-11-23T04:49:12.685Z,netscan/router1,tcpsvd: end 12 exit 0
+2026-11-23T04:49:12.686Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:12.686Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:12.686Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:13.695Z,netscan/C2,NICK bot-10-99-0-60
+2026-11-23T04:49:13.695Z,netscan/C2,USER bot-10-99-0-60 0 * :bot-10-99-0-60
+2026-11-23T04:49:14.696Z,netscan/C2,PRIVMSG #botnet :[ONLINE] bot connected from 10.99.0.60
+2026-11-23T04:49:15.698Z,netscan/C2,QUIT
+2026-11-23T04:49:16.700Z,netscan/scanner,
+2026-11-23T04:49:16.700Z,netscan/scanner,"'=== [5/5] Follow-Up Actions ==="
+2026-11-23T04:49:16.700Z,netscan/scanner,[AP Follow-Up]
+2026-11-23T04:49:16.700Z,netscan/scanner,  -> AP #1: 'Campus_Lab_2G' (84:16:f9:12:34:56) signal=-48.00 dBm
+2026-11-23T04:49:16.700Z,netscan/scanner,  -> AP #2: 'Coffee Shop 5G' (10:fe:ed:aa:bb:cc) signal=-63.00 dBm
+2026-11-23T04:49:16.700Z,netscan/scanner,  -> AP #3: 'Guest_Open_WiFi' (aa:bb:cc:dd:ee:ff) signal=-71.00 dBm
+2026-11-23T04:49:16.700Z,netscan/scanner,  -> AP #4: '(hidden)' (02:11:22:33:44:55) signal=-82.00 dBm
+2026-11-23T04:49:16.700Z,netscan/scanner,[Host Follow-Up]
+2026-11-23T04:49:16.701Z,netscan/scanner,  -> Trying Telnet 10.99.0.10...
+2026-11-23T04:49:16.702Z,netscan/scanner,  -> Trying Telnet 10.99.0.12...
+2026-11-23T04:49:16.703Z,netscan/scanner,  -> Trying Telnet 10.99.0.13...
+2026-11-23T04:49:16.703Z,netscan/scanner,  -> Trying vsftpd 2.3.4 backdoor on 10.99.0.40:21...
+2026-11-23T04:49:16.703Z,netscan/scanner,  -> [Not used rn] 10.99.0.40:25 open (no custom action defined)
+2026-11-23T04:49:16.703Z,netscan/scanner,  -> [Not used rn] 10.99.0.40:22 open (no custom action defined)
+2026-11-23T04:49:16.703Z,netscan/router2,tcpsvd: start 16 10.99.0.12:23-10.99.0.60:53692
+2026-11-23T04:49:16.704Z,netscan/scanner,  -> Trying Telnet 10.99.0.40...
+2026-11-23T04:49:16.704Z,netscan/router1,tcpsvd: start 16 10.99.0.10:23-10.99.0.60:41114
+2026-11-23T04:49:16.704Z,netscan/router1,[::ffff:10.99.0.60]:46190: response:401
+2026-11-23T04:49:16.704Z,netscan/router2,[::ffff:10.99.0.60]:57806: response:401
+2026-11-23T04:49:16.705Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.20:80 replied: Hello from Local LAN Device
+2026-11-23T04:49:16.705Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.10:80 replied: (no body)
+2026-11-23T04:49:16.705Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:16.705Z,netscan/router3,tcpsvd: start 16 10.99.0.13:23-10.99.0.60:36352
+2026-11-23T04:49:16.705Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:16.705Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:16.706Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.12:8080 replied: (no body)
+2026-11-23T04:49:16.706Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.30:80 replied: Simple Victim Website
+2026-11-23T04:49:16.706Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.13:8080 replied: (no body)
+2026-11-23T04:49:16.706Z,netscan/router3,[::ffff:10.99.0.60]:33820: response:401
+2026-11-23T04:49:16.738Z,netscan/scanner,  -> [Not used rn] HTTP 10.99.0.40:80 replied: <html><head><title>Metasploitable2 - Linux</title></head><body>
+2026-11-23T04:49:18.630Z,netscan/router1,tcpsvd: end 16 exit 0
+2026-11-23T04:49:18.630Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:18.630Z,netscan/router3,tcpsvd: end 16 exit 0
+2026-11-23T04:49:18.630Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:18.630Z,netscan/router2,tcpsvd: end 16 exit 0
+2026-11-23T04:49:18.630Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:18.635Z,netscan/router1,tcpsvd: start 18 10.99.0.10:23-10.99.0.60:41122
+2026-11-23T04:49:18.635Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:18.635Z,netscan/router2,tcpsvd: start 19 10.99.0.12:23-10.99.0.60:53702
+2026-11-23T04:49:18.635Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:18.636Z,netscan/router3,tcpsvd: start 19 10.99.0.13:23-10.99.0.60:36364
+2026-11-23T04:49:18.636Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:20.560Z,netscan/router1,tcpsvd: end 18 exit 0
+2026-11-23T04:49:20.560Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:20.560Z,netscan/router2,tcpsvd: end 19 exit 0
+2026-11-23T04:49:20.560Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:20.561Z,netscan/router3,tcpsvd: end 19 exit 0
+2026-11-23T04:49:20.561Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:20.562Z,netscan/router1,tcpsvd: start 20 10.99.0.10:23-10.99.0.60:59908
+2026-11-23T04:49:20.562Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:20.563Z,netscan/router3,tcpsvd: start 21 10.99.0.13:23-10.99.0.60:44122
+2026-11-23T04:49:20.563Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:20.563Z,netscan/router2,tcpsvd: start 21 10.99.0.12:23-10.99.0.60:44372
+2026-11-23T04:49:20.563Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:22.490Z,netscan/router3,tcpsvd: end 21 exit 0
+2026-11-23T04:49:22.491Z,netscan/router1,tcpsvd: end 20 exit 0
+2026-11-23T04:49:22.491Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:22.491Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:22.491Z,netscan/router2,tcpsvd: end 21 exit 0
+2026-11-23T04:49:22.491Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:22.493Z,netscan/router1,tcpsvd: start 22 10.99.0.10:23-10.99.0.60:59924
+2026-11-23T04:49:22.493Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:22.493Z,netscan/router3,tcpsvd: start 23 10.99.0.13:23-10.99.0.60:44128
+2026-11-23T04:49:22.493Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:22.493Z,netscan/router2,tcpsvd: start 23 10.99.0.12:23-10.99.0.60:44384
+2026-11-23T04:49:22.493Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:24.419Z,netscan/router1,tcpsvd: end 22 exit 0
+2026-11-23T04:49:24.419Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:24.419Z,netscan/router3,tcpsvd: end 23 exit 0
+2026-11-23T04:49:24.419Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:24.419Z,netscan/router2,tcpsvd: end 23 exit 0
+2026-11-23T04:49:24.419Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:24.422Z,netscan/router1,tcpsvd: start 24 10.99.0.10:23-10.99.0.60:59932
+2026-11-23T04:49:24.422Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:24.422Z,netscan/router3,tcpsvd: start 25 10.99.0.13:23-10.99.0.60:44134
+2026-11-23T04:49:24.422Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:24.422Z,netscan/router2,tcpsvd: start 25 10.99.0.12:23-10.99.0.60:44394
+2026-11-23T04:49:24.422Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:26.345Z,netscan/router1,tcpsvd: end 24 exit 0
+2026-11-23T04:49:26.345Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:26.345Z,netscan/router3,tcpsvd: end 25 exit 0
+2026-11-23T04:49:26.345Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:26.345Z,netscan/router2,tcpsvd: end 25 exit 0
+2026-11-23T04:49:26.345Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:26.347Z,netscan/router1,tcpsvd: start 26 10.99.0.10:23-10.99.0.60:59934
+2026-11-23T04:49:26.347Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:26.347Z,netscan/router3,tcpsvd: start 27 10.99.0.13:23-10.99.0.60:44138
+2026-11-23T04:49:26.347Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:26.347Z,netscan/router2,tcpsvd: start 27 10.99.0.12:23-10.99.0.60:44410
+2026-11-23T04:49:26.347Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:28.275Z,netscan/router1,tcpsvd: end 26 exit 0
+2026-11-23T04:49:28.275Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:28.275Z,netscan/router3,tcpsvd: end 27 exit 0
+2026-11-23T04:49:28.275Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:28.275Z,netscan/router2,tcpsvd: end 27 exit 0
+2026-11-23T04:49:28.275Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:28.278Z,netscan/router1,tcpsvd: start 28 10.99.0.10:23-10.99.0.60:59938
+2026-11-23T04:49:28.278Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:28.278Z,netscan/router3,tcpsvd: start 29 10.99.0.13:23-10.99.0.60:44154
+2026-11-23T04:49:28.278Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:28.278Z,netscan/router2,tcpsvd: start 29 10.99.0.12:23-10.99.0.60:44420
+2026-11-23T04:49:28.278Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:28.729Z,netscan/C2,[::ffff:10.99.0.40]:49040: response:200
+2026-11-23T04:49:30.208Z,netscan/router1,tcpsvd: end 28 exit 0
+2026-11-23T04:49:30.208Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:30.208Z,netscan/router3,tcpsvd: end 29 exit 0
+2026-11-23T04:49:30.208Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:30.208Z,netscan/router2,tcpsvd: end 29 exit 0
+2026-11-23T04:49:30.208Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:30.210Z,netscan/router1,tcpsvd: start 30 10.99.0.10:23-10.99.0.60:49292
+2026-11-23T04:49:30.210Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:30.210Z,netscan/router3,tcpsvd: start 31 10.99.0.13:23-10.99.0.60:45366
+2026-11-23T04:49:30.210Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:30.210Z,netscan/router2,tcpsvd: start 31 10.99.0.12:23-10.99.0.60:39994
+2026-11-23T04:49:30.210Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:32.137Z,netscan/router1,tcpsvd: end 30 exit 0
+2026-11-23T04:49:32.137Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:32.137Z,netscan/router3,tcpsvd: end 31 exit 0
+2026-11-23T04:49:32.137Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:32.137Z,netscan/router2,tcpsvd: end 31 exit 0
+2026-11-23T04:49:32.137Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:32.139Z,netscan/router1,tcpsvd: start 32 10.99.0.10:23-10.99.0.60:49298
+2026-11-23T04:49:32.139Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:32.139Z,netscan/router3,tcpsvd: start 33 10.99.0.13:23-10.99.0.60:45376
+2026-11-23T04:49:32.139Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:32.139Z,netscan/router2,tcpsvd: start 33 10.99.0.12:23-10.99.0.60:40000
+2026-11-23T04:49:32.139Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:32.754Z,netscan/router1,Nov 23 04:49:32 a7c1b0328d4d auth.info login[33]: root login on 'pts/0'
+2026-11-23T04:49:33.555Z,netscan/router1,tcpsvd: end 32 exit 0
+2026-11-23T04:49:33.555Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:34.046Z,netscan/scanner,  -> [OK] 10.99.0.10 creds root:12345 - infecting...
+2026-11-23T04:49:34.049Z,netscan/router1,tcpsvd: start 34 10.99.0.10:23-10.99.0.60:49308
+2026-11-23T04:49:34.049Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:34.065Z,netscan/router3,tcpsvd: end 33 exit 0
+2026-11-23T04:49:34.065Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:34.065Z,netscan/router2,tcpsvd: end 33 exit 0
+2026-11-23T04:49:34.065Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:34.066Z,netscan/router2,tcpsvd: start 35 10.99.0.12:23-10.99.0.60:40008
+2026-11-23T04:49:34.066Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:34.067Z,netscan/router3,tcpsvd: start 35 10.99.0.13:23-10.99.0.60:45386
+2026-11-23T04:49:34.067Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:34.650Z,netscan/router1,Nov 23 04:49:34 a7c1b0328d4d auth.info login[35]: root login on 'pts/0'
+2026-11-23T04:49:35.458Z,netscan/C2,[::ffff:10.99.0.10]:42580: response:200
+2026-11-23T04:49:35.466Z,netscan/router1,tcpsvd: end 34 exit 0
+2026-11-23T04:49:35.466Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:35.993Z,netscan/router3,tcpsvd: end 35 exit 0
+2026-11-23T04:49:35.993Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:35.993Z,netscan/router2,tcpsvd: end 35 exit 0
+2026-11-23T04:49:35.993Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:35.995Z,netscan/router3,tcpsvd: start 37 10.99.0.13:23-10.99.0.60:45394
+2026-11-23T04:49:35.995Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:35.996Z,netscan/router2,tcpsvd: start 37 10.99.0.12:23-10.99.0.60:40024
+2026-11-23T04:49:35.996Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:37.922Z,netscan/router2,tcpsvd: end 37 exit 0
+2026-11-23T04:49:37.923Z,netscan/router3,tcpsvd: end 37 exit 0
+2026-11-23T04:49:37.923Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:37.923Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:37.928Z,netscan/router2,tcpsvd: start 39 10.99.0.12:23-10.99.0.60:40036
+2026-11-23T04:49:37.928Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:37.929Z,netscan/router3,tcpsvd: start 39 10.99.0.13:23-10.99.0.60:45396
+2026-11-23T04:49:37.929Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:37.957Z,netscan/C2,NICK bot-10-99-0-60
+2026-11-23T04:49:37.957Z,netscan/C2,USER bot-10-99-0-60 0 * :bot-10-99-0-60
+2026-11-23T04:49:38.732Z,netscan/scanner,  -> [OK] 10.99.0.40 backdoor shell obtained - infecting...
+2026-11-23T04:49:38.958Z,netscan/C2,PRIVMSG #botnet :[INFECTED] 10.99.0.60 -> 10.99.0.10 via telnet (root:12345)
+2026-11-23T04:49:39.814Z,netscan/router1,tcpsvd: start 206 10.99.0.10:23-10.99.0.40:45622
+2026-11-23T04:49:39.814Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:39.818Z,netscan/router3,tcpsvd: start 42 10.99.0.13:23-10.99.0.40:58678
+2026-11-23T04:49:39.818Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:39.818Z,netscan/router2,tcpsvd: start 41 10.99.0.12:23-10.99.0.40:49568
+2026-11-23T04:49:39.818Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:39.837Z,netscan/router1,tcpsvd: end 206 exit 0
+2026-11-23T04:49:39.837Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:39.839Z,netscan/router3,tcpsvd: end 42 exit 0
+2026-11-23T04:49:39.839Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:39.839Z,netscan/router2,tcpsvd: end 41 exit 0
+2026-11-23T04:49:39.839Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:39.847Z,netscan/C2,[CONNECTED][RSHELL] bot=dacfecf0836f ip=10.99.0.40 time=Sun Nov 22 23:49:39 UTC 2026
+2026-11-23T04:49:39.854Z,netscan/router3,tcpsvd: end 39 exit 0
+2026-11-23T04:49:39.854Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:39.854Z,netscan/router2,tcpsvd: end 39 exit 0
+2026-11-23T04:49:39.854Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:39.855Z,netscan/router3,tcpsvd: start 44 10.99.0.13:23-10.99.0.60:48720
+2026-11-23T04:49:39.855Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:39.855Z,netscan/router2,tcpsvd: start 44 10.99.0.12:23-10.99.0.60:50480
+2026-11-23T04:49:39.855Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:39.959Z,netscan/C2,QUIT
+2026-11-23T04:49:41.273Z,netscan/router3,tcpsvd: end 44 exit 0
+2026-11-23T04:49:41.273Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:41.764Z,netscan/scanner,  -> [OK] 10.99.0.13 creds admin:password - infecting...
+2026-11-23T04:49:41.767Z,netscan/router3,tcpsvd: start 46 10.99.0.13:23-10.99.0.60:48728
+2026-11-23T04:49:41.767Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:41.784Z,netscan/router2,tcpsvd: end 44 exit 0
+2026-11-23T04:49:41.784Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:41.785Z,netscan/router2,tcpsvd: start 46 10.99.0.12:23-10.99.0.60:50490
+2026-11-23T04:49:41.785Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:43.175Z,netscan/C2,[::ffff:10.99.0.13]:51428: response:200
+2026-11-23T04:49:43.183Z,netscan/router3,tcpsvd: end 46 exit 0
+2026-11-23T04:49:43.183Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:49:43.235Z,netscan/router1,tcpsvd: start 359 10.99.0.10:23-10.99.0.13:34531
+2026-11-23T04:49:43.235Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:43.256Z,netscan/router1,tcpsvd: end 359 exit 0
+2026-11-23T04:49:43.256Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:43.710Z,netscan/router2,tcpsvd: end 46 exit 0
+2026-11-23T04:49:43.710Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:49:43.711Z,netscan/router2,tcpsvd: start 48 10.99.0.12:23-10.99.0.60:50496
+2026-11-23T04:49:43.711Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:43.860Z,netscan/router1,[::ffff:10.99.0.40]:50898: response:401
+2026-11-23T04:49:43.861Z,netscan/router3,[::ffff:10.99.0.40]:32890: response:401
+2026-11-23T04:49:43.861Z,netscan/router2,[::ffff:10.99.0.40]:37006: response:401
+2026-11-23T04:49:43.871Z,netscan/router1,tcpsvd: start 413 10.99.0.10:23-10.99.0.40:45626
+2026-11-23T04:49:43.871Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:43.871Z,netscan/router3,tcpsvd: start 720 10.99.0.13:23-10.99.0.40:58682
+2026-11-23T04:49:43.871Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:43.871Z,netscan/router2,tcpsvd: start 51 10.99.0.12:23-10.99.0.40:49580
+2026-11-23T04:49:43.871Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:44.259Z,netscan/C2,NICK bot-10-99-0-13
+2026-11-23T04:49:44.259Z,netscan/C2,USER bot-10-99-0-13 0 * :bot-10-99-0-13
+2026-11-23T04:49:45.260Z,netscan/C2,PRIVMSG #botnet :[ONLINE] bot connected from 10.99.0.13
+2026-11-23T04:49:45.638Z,netscan/router2,tcpsvd: end 48 exit 0
+2026-11-23T04:49:45.638Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:45.640Z,netscan/router2,tcpsvd: start 53 10.99.0.12:23-10.99.0.60:50504
+2026-11-23T04:49:45.640Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:45.769Z,netscan/router1,tcpsvd: start 515 10.99.0.10:23-10.99.0.40:45638
+2026-11-23T04:49:45.769Z,netscan/router1,tcpsvd: status 2/30
+2026-11-23T04:49:45.769Z,netscan/router3,tcpsvd: start 726 10.99.0.13:23-10.99.0.40:58694
+2026-11-23T04:49:45.769Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:45.769Z,netscan/router2,tcpsvd: start 55 10.99.0.12:23-10.99.0.40:49586
+2026-11-23T04:49:45.769Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:45.786Z,netscan/router1,tcpsvd: end 413 exit 0
+2026-11-23T04:49:45.786Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:45.786Z,netscan/router3,tcpsvd: end 720 exit 0
+2026-11-23T04:49:45.786Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:45.786Z,netscan/router2,tcpsvd: end 51 exit 0
+2026-11-23T04:49:45.786Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:46.261Z,netscan/C2,QUIT
+2026-11-23T04:49:46.372Z,netscan/router1,Nov 23 04:49:46 a7c1b0328d4d auth.info login[516]: root login on 'pts/1'
+2026-11-23T04:49:47.057Z,netscan/router2,tcpsvd: end 53 exit 0
+2026-11-23T04:49:47.057Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:47.183Z,netscan/router1,tcpsvd: end 515 exit 0
+2026-11-23T04:49:47.183Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:47.264Z,netscan/router1,tcpsvd: start 567 10.99.0.10:23-10.99.0.13:36230
+2026-11-23T04:49:47.264Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:47.265Z,netscan/router1,[::ffff:10.99.0.13]:51178: response:401
+2026-11-23T04:49:47.545Z,netscan/scanner,  -> [OK] 10.99.0.12 creds admin:toor - infecting...
+2026-11-23T04:49:47.547Z,netscan/router2,tcpsvd: start 57 10.99.0.12:23-10.99.0.60:50520
+2026-11-23T04:49:47.547Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:47.675Z,netscan/router2,tcpsvd: start 59 10.99.0.12:23-10.99.0.40:49598
+2026-11-23T04:49:47.675Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:47.676Z,netscan/router3,tcpsvd: start 759 10.99.0.13:23-10.99.0.40:58704
+2026-11-23T04:49:47.676Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:47.677Z,netscan/router1,tcpsvd: start 578 10.99.0.10:23-10.99.0.40:45642
+2026-11-23T04:49:47.677Z,netscan/router1,tcpsvd: status 2/30
+2026-11-23T04:49:47.694Z,netscan/router3,tcpsvd: end 726 exit 0
+2026-11-23T04:49:47.694Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:47.694Z,netscan/router2,tcpsvd: end 55 exit 0
+2026-11-23T04:49:47.694Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:48.280Z,netscan/router1,Nov 23 04:49:48 a7c1b0328d4d auth.info login[579]: root login on 'pts/1'
+2026-11-23T04:49:48.526Z,netscan/router3,tcpsvd: start 764 10.99.0.13:23-10.99.0.10:38481
+2026-11-23T04:49:48.526Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:48.526Z,netscan/router2,tcpsvd: start 61 10.99.0.12:23-10.99.0.10:37105
+2026-11-23T04:49:48.526Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:48.527Z,netscan/router1,tcpsvd: start 704 10.99.0.10:23-10.99.0.10:36431
+2026-11-23T04:49:48.527Z,netscan/router1,tcpsvd: status 3/30
+2026-11-23T04:49:48.547Z,netscan/router3,tcpsvd: end 764 exit 0
+2026-11-23T04:49:48.548Z,netscan/router1,tcpsvd: end 704 exit 0
+2026-11-23T04:49:48.548Z,netscan/router2,tcpsvd: end 61 exit 0
+2026-11-23T04:49:48.549Z,netscan/router1,tcpsvd: status 2/30
+2026-11-23T04:49:48.549Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:48.549Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:48.958Z,netscan/C2,[::ffff:10.99.0.12]:60112: response:200
+2026-11-23T04:49:48.966Z,netscan/router2,tcpsvd: end 57 exit 0
+2026-11-23T04:49:48.966Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:49.013Z,netscan/router1,tcpsvd: start 868 10.99.0.10:23-10.99.0.12:43761
+2026-11-23T04:49:49.013Z,netscan/router1,tcpsvd: status 3/30
+2026-11-23T04:49:49.035Z,netscan/router1,tcpsvd: end 868 exit 0
+2026-11-23T04:49:49.035Z,netscan/router1,tcpsvd: status 2/30
+2026-11-23T04:49:49.095Z,netscan/router1,tcpsvd: end 578 exit 0
+2026-11-23T04:49:49.095Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:49.189Z,netscan/router1,tcpsvd: end 567 exit 0
+2026-11-23T04:49:49.189Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:49.191Z,netscan/router1,tcpsvd: start 876 10.99.0.10:23-10.99.0.13:42560
+2026-11-23T04:49:49.191Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:49.555Z,netscan/C2,NICK bot-10-99-0-10
+2026-11-23T04:49:49.555Z,netscan/C2,USER bot-10-99-0-10 0 * :bot-10-99-0-10
+2026-11-23T04:49:49.585Z,netscan/router3,tcpsvd: start 782 10.99.0.13:23-10.99.0.40:47796
+2026-11-23T04:49:49.585Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:49.585Z,netscan/router2,tcpsvd: start 735 10.99.0.12:23-10.99.0.40:58514
+2026-11-23T04:49:49.585Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:49.603Z,netscan/router3,tcpsvd: end 759 exit 0
+2026-11-23T04:49:49.603Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:49.603Z,netscan/router2,tcpsvd: end 59 exit 0
+2026-11-23T04:49:49.603Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:49.793Z,netscan/router1,Nov 23 04:49:49 a7c1b0328d4d auth.info login[877]: root login on 'pts/0'
+2026-11-23T04:49:50.556Z,netscan/C2,PRIVMSG #botnet :[ONLINE] bot connected from 10.99.0.10
+2026-11-23T04:49:50.605Z,netscan/router1,tcpsvd: end 876 exit 0
+2026-11-23T04:49:50.605Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:51.097Z,netscan/router1,tcpsvd: start 882 10.99.0.10:23-10.99.0.13:42574
+2026-11-23T04:49:51.097Z,netscan/router1,tcpsvd: status 1/30
+2026-11-23T04:49:51.496Z,netscan/router3,tcpsvd: start 805 10.99.0.13:23-10.99.0.40:47812
+2026-11-23T04:49:51.496Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:51.496Z,netscan/router2,tcpsvd: start 758 10.99.0.12:23-10.99.0.40:58516
+2026-11-23T04:49:51.496Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:51.514Z,netscan/router3,tcpsvd: end 782 exit 0
+2026-11-23T04:49:51.514Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:51.514Z,netscan/router2,tcpsvd: end 735 exit 0
+2026-11-23T04:49:51.514Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:51.557Z,netscan/C2,QUIT
+2026-11-23T04:49:51.699Z,netscan/router1,Nov 23 04:49:51 a7c1b0328d4d auth.info login[883]: root login on 'pts/0'
+2026-11-23T04:49:52.505Z,netscan/C2,[::ffff:10.99.0.10]:40406: response:200
+2026-11-23T04:49:52.513Z,netscan/router1,tcpsvd: end 882 exit 0
+2026-11-23T04:49:52.513Z,netscan/router1,tcpsvd: status 0/30
+2026-11-23T04:49:52.562Z,netscan/router2,tcpsvd: start 762 10.99.0.12:23-10.99.0.10:34002
+2026-11-23T04:49:52.562Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:52.562Z,netscan/router2,[::ffff:10.99.0.10]:58072: response:401
+2026-11-23T04:49:53.404Z,netscan/router3,tcpsvd: start 821 10.99.0.13:23-10.99.0.40:47816
+2026-11-23T04:49:53.404Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:53.404Z,netscan/router2,tcpsvd: start 772 10.99.0.12:23-10.99.0.40:58530
+2026-11-23T04:49:53.404Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:53.422Z,netscan/router3,tcpsvd: end 805 exit 0
+2026-11-23T04:49:53.422Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:53.422Z,netscan/router2,tcpsvd: end 758 exit 0
+2026-11-23T04:49:53.422Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:54.488Z,netscan/router2,tcpsvd: end 762 exit 0
+2026-11-23T04:49:54.488Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:54.490Z,netscan/router2,tcpsvd: start 776 10.99.0.12:23-10.99.0.10:34010
+2026-11-23T04:49:54.490Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:55.007Z,netscan/C2,NICK bot-10-99-0-13
+2026-11-23T04:49:55.007Z,netscan/C2,USER bot-10-99-0-13 0 * :bot-10-99-0-13
+2026-11-23T04:49:55.310Z,netscan/router2,tcpsvd: start 788 10.99.0.12:23-10.99.0.40:58546
+2026-11-23T04:49:55.310Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:55.311Z,netscan/router3,tcpsvd: start 839 10.99.0.13:23-10.99.0.40:47820
+2026-11-23T04:49:55.311Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:55.329Z,netscan/router3,tcpsvd: end 821 exit 0
+2026-11-23T04:49:55.329Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:55.329Z,netscan/router2,tcpsvd: end 772 exit 0
+2026-11-23T04:49:55.329Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:56.007Z,netscan/C2,PRIVMSG #botnet :[INFECTED] 10.99.0.13 -> 10.99.0.10 via telnet (root:12345)
+2026-11-23T04:49:56.416Z,netscan/router2,tcpsvd: end 776 exit 0
+2026-11-23T04:49:56.416Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:56.417Z,netscan/router2,tcpsvd: start 792 10.99.0.12:23-10.99.0.10:34020
+2026-11-23T04:49:56.417Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:57.008Z,netscan/C2,QUIT
+2026-11-23T04:49:57.217Z,netscan/router3,tcpsvd: start 850 10.99.0.13:23-10.99.0.40:47826
+2026-11-23T04:49:57.217Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:57.217Z,netscan/router2,tcpsvd: start 804 10.99.0.12:23-10.99.0.40:58556
+2026-11-23T04:49:57.217Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:57.235Z,netscan/router3,tcpsvd: end 839 exit 0
+2026-11-23T04:49:57.235Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:57.235Z,netscan/router2,tcpsvd: end 788 exit 0
+2026-11-23T04:49:57.235Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:58.342Z,netscan/router2,tcpsvd: end 792 exit 0
+2026-11-23T04:49:58.342Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:49:58.344Z,netscan/router2,tcpsvd: start 807 10.99.0.12:23-10.99.0.10:34028
+2026-11-23T04:49:58.344Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:49:59.124Z,netscan/router3,tcpsvd: start 859 10.99.0.13:23-10.99.0.40:47842
+2026-11-23T04:49:59.124Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:49:59.124Z,netscan/router2,tcpsvd: start 815 10.99.0.12:23-10.99.0.40:58572
+2026-11-23T04:49:59.124Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:49:59.142Z,netscan/router3,tcpsvd: end 850 exit 0
+2026-11-23T04:49:59.142Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:49:59.142Z,netscan/router2,tcpsvd: end 804 exit 0
+2026-11-23T04:49:59.142Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:00.269Z,netscan/router2,tcpsvd: end 807 exit 0
+2026-11-23T04:50:00.269Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:00.271Z,netscan/router2,tcpsvd: start 818 10.99.0.12:23-10.99.0.10:56132
+2026-11-23T04:50:00.271Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:01.031Z,netscan/router3,tcpsvd: start 868 10.99.0.13:23-10.99.0.40:42742
+2026-11-23T04:50:01.031Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:01.032Z,netscan/router2,tcpsvd: start 826 10.99.0.12:23-10.99.0.40:41786
+2026-11-23T04:50:01.032Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:50:01.049Z,netscan/router3,tcpsvd: end 859 exit 0
+2026-11-23T04:50:01.049Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:01.049Z,netscan/router2,tcpsvd: end 815 exit 0
+2026-11-23T04:50:01.049Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:02.200Z,netscan/router2,tcpsvd: end 818 exit 0
+2026-11-23T04:50:02.200Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:02.202Z,netscan/router2,tcpsvd: start 829 10.99.0.12:23-10.99.0.10:56148
+2026-11-23T04:50:02.202Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:02.941Z,netscan/router3,tcpsvd: start 877 10.99.0.13:23-10.99.0.40:42746
+2026-11-23T04:50:02.941Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:02.941Z,netscan/router2,tcpsvd: start 837 10.99.0.12:23-10.99.0.40:41802
+2026-11-23T04:50:02.941Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:50:02.959Z,netscan/router3,tcpsvd: end 868 exit 0
+2026-11-23T04:50:02.959Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:02.959Z,netscan/router2,tcpsvd: end 826 exit 0
+2026-11-23T04:50:02.959Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:04.125Z,netscan/router2,tcpsvd: end 829 exit 0
+2026-11-23T04:50:04.125Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:04.127Z,netscan/router2,tcpsvd: start 840 10.99.0.12:23-10.99.0.10:56156
+2026-11-23T04:50:04.127Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:04.847Z,netscan/router3,tcpsvd: start 888 10.99.0.13:23-10.99.0.40:42760
+2026-11-23T04:50:04.847Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:04.847Z,netscan/router2,tcpsvd: start 848 10.99.0.12:23-10.99.0.40:41810
+2026-11-23T04:50:04.847Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:50:04.866Z,netscan/router3,tcpsvd: end 877 exit 0
+2026-11-23T04:50:04.866Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:04.866Z,netscan/router2,tcpsvd: end 837 exit 0
+2026-11-23T04:50:04.866Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:06.053Z,netscan/router2,tcpsvd: end 840 exit 0
+2026-11-23T04:50:06.053Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:06.055Z,netscan/router2,tcpsvd: start 851 10.99.0.12:23-10.99.0.10:56164
+2026-11-23T04:50:06.055Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:06.756Z,netscan/router3,tcpsvd: start 897 10.99.0.13:23-10.99.0.40:42762
+2026-11-23T04:50:06.756Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:06.756Z,netscan/router2,tcpsvd: start 859 10.99.0.12:23-10.99.0.40:41816
+2026-11-23T04:50:06.756Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:50:06.774Z,netscan/router3,tcpsvd: end 888 exit 0
+2026-11-23T04:50:06.774Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:06.774Z,netscan/router2,tcpsvd: end 848 exit 0
+2026-11-23T04:50:06.774Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:07.982Z,netscan/router2,tcpsvd: end 851 exit 0
+2026-11-23T04:50:07.982Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:07.986Z,netscan/router2,tcpsvd: start 864 10.99.0.12:23-10.99.0.10:56172
+2026-11-23T04:50:07.986Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:08.663Z,netscan/router3,tcpsvd: start 906 10.99.0.13:23-10.99.0.40:42774
+2026-11-23T04:50:08.663Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:08.663Z,netscan/router2,tcpsvd: start 872 10.99.0.12:23-10.99.0.40:41818
+2026-11-23T04:50:08.663Z,netscan/router2,tcpsvd: status 3/30
+2026-11-23T04:50:08.681Z,netscan/router3,tcpsvd: end 897 exit 0
+2026-11-23T04:50:08.681Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:08.681Z,netscan/router2,tcpsvd: end 859 exit 0
+2026-11-23T04:50:08.681Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:09.911Z,netscan/router2,tcpsvd: end 864 exit 0
+2026-11-23T04:50:09.911Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:09.913Z,netscan/router2,tcpsvd: start 875 10.99.0.12:23-10.99.0.10:45846
+2026-11-23T04:50:09.913Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:10.079Z,netscan/router2,tcpsvd: end 872 exit 0
+2026-11-23T04:50:10.079Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:10.574Z,netscan/router3,tcpsvd: start 916 10.99.0.13:23-10.99.0.40:55292
+2026-11-23T04:50:10.574Z,netscan/router3,tcpsvd: status 2/30
+2026-11-23T04:50:10.574Z,netscan/router2,tcpsvd: start 883 10.99.0.12:23-10.99.0.40:59612
+2026-11-23T04:50:10.574Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:10.590Z,netscan/router3,tcpsvd: end 906 exit 0
+2026-11-23T04:50:10.590Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:11.839Z,netscan/router2,tcpsvd: end 875 exit 0
+2026-11-23T04:50:11.839Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:11.841Z,netscan/router2,tcpsvd: start 886 10.99.0.12:23-10.99.0.10:45862
+2026-11-23T04:50:11.841Z,netscan/router2,tcpsvd: status 2/30
+2026-11-23T04:50:11.990Z,netscan/router3,tcpsvd: end 916 exit 0
+2026-11-23T04:50:11.990Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:50:11.993Z,netscan/router2,tcpsvd: end 883 exit 0
+2026-11-23T04:50:11.993Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:12.484Z,netscan/router3,tcpsvd: start 925 10.99.0.13:23-10.99.0.40:55300
+2026-11-23T04:50:12.484Z,netscan/router3,tcpsvd: status 1/30
+2026-11-23T04:50:13.483Z,netscan/C2,NICK bot-10-99-0-40
+2026-11-23T04:50:13.483Z,netscan/C2,USER bot-10-99-0-40 0 * :bot-10-99-0-40
+2026-11-23T04:50:13.768Z,netscan/router2,tcpsvd: end 886 exit 0
+2026-11-23T04:50:13.768Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:50:13.770Z,netscan/router2,tcpsvd: start 899 10.99.0.12:23-10.99.0.10:45870
+2026-11-23T04:50:13.770Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:13.901Z,netscan/router3,tcpsvd: end 925 exit 0
+2026-11-23T04:50:13.902Z,netscan/router3,tcpsvd: status 0/30
+2026-11-23T04:50:15.392Z,netscan/C2,NICK bot-10-99-0-40
+2026-11-23T04:50:15.392Z,netscan/C2,USER bot-10-99-0-40 0 * :bot-10-99-0-40
+2026-11-23T04:50:15.700Z,netscan/router2,tcpsvd: end 899 exit 0
+2026-11-23T04:50:15.700Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:50:15.702Z,netscan/router2,tcpsvd: start 909 10.99.0.12:23-10.99.0.10:45882
+2026-11-23T04:50:15.702Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:15.850Z,netscan/scanner,  -> 10.99.0.40 telnet login failed.
+2026-11-23T04:50:15.851Z,netscan/scanner,Done.
+2026-11-23T04:50:17.628Z,netscan/router2,tcpsvd: end 909 exit 0
+2026-11-23T04:50:17.628Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:50:17.630Z,netscan/router2,tcpsvd: start 918 10.99.0.12:23-10.99.0.10:45892
+2026-11-23T04:50:17.630Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:19.048Z,netscan/router2,tcpsvd: end 918 exit 0
+2026-11-23T04:50:19.048Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:50:19.541Z,netscan/router2,tcpsvd: start 927 10.99.0.12:23-10.99.0.10:34536
+2026-11-23T04:50:19.541Z,netscan/router2,tcpsvd: status 1/30
+2026-11-23T04:50:20.948Z,netscan/C2,[::ffff:10.99.0.12]:35766: response:200
+2026-11-23T04:50:20.955Z,netscan/router2,tcpsvd: end 927 exit 0
+2026-11-23T04:50:20.955Z,netscan/router2,tcpsvd: status 0/30
+2026-11-23T04:50:23.453Z,netscan/C2,NICK bot-10-99-0-10
+2026-11-23T04:50:23.453Z,netscan/C2,USER bot-10-99-0-10 0 * :bot-10-99-0-10
+2026-11-23T04:50:24.454Z,netscan/C2,PRIVMSG #botnet :[INFECTED] 10.99.0.10 -> 10.99.0.12 via telnet (admin:toor)
+2026-11-23T04:50:25.455Z,netscan/C2,QUIT
+2026-11-23T04:51:58.775Z,netscan/C2,total 17
+2026-11-23T04:51:58.775Z,netscan/C2,drwxrwxrwx 1 root root  512 Nov 22 23:35 .
+2026-11-23T04:51:58.775Z,netscan/C2,drwxr-xr-x 1 root root 4096 Nov 22 23:48 ..
+2026-11-23T04:51:58.775Z,netscan/C2,"'-rwxrwxrwx 1 root root  689 Nov 22 23:32 Fake-file-1-very-important.txt"
+2026-11-23T04:51:58.775Z,netscan/C2,"'-rwxrwxrwx 1 root root  880 Nov 22 23:34 SuccesfulRShell.txt"
+2026-11-23T04:51:58.775Z,netscan/C2,"'-rwxrwxrwx 1 root root  513 Nov 22 23:33 creds-portant-cred.csv"
+2026-11-23T04:52:10.651Z,netscan/C2,Fake-file-1-very-important.txt
+2026-11-23T04:52:10.651Z,netscan/C2,SuccesfulRShell.txt
+2026-11-23T04:52:10.651Z,netscan/C2,creds-portant-cred.csv
+2026-11-23T04:53:08.603Z,netscan/C2,#####################################################################
+2026-11-23T04:53:08.603Z,netscan/C2,###   FLAG CAPTURED -  ACHIEVED             					  ###
+2026-11-23T04:53:08.603Z,netscan/C2,#####################################################################
+2026-11-23T04:53:08.603Z,netscan/C2,
+2026-11-23T04:53:08.603Z,netscan/C2,  reaching this file from the C2 means the
+2026-11-23T04:53:08.603Z,netscan/C2,  full attack chain succeeded:
+2026-11-23T04:53:08.603Z,netscan/C2,
+2026-11-23T04:53:08.603Z,netscan/C2,   [1] wireless/lan discovery .............. subnet sweep 10.99.0.0/24
+2026-11-23T04:53:08.603Z,netscan/C2,   [2] initial foothold .................... telnet weak-credential login
+2026-11-23T04:53:08.603Z,netscan/C2,   [3] self-copy (worm spread) ............. HTTP payload fetch :8899
+2026-11-23T04:53:08.603Z,netscan/C2,   [4] secondary exploit ................... vsftpd 2.3.4 backdoor -> root
+2026-11-23T04:53:08.603Z,netscan/C2,   [5] callback channel .................... reverse shell -> C2 :4444
+2026-11-23T04:53:08.603Z,netscan/C2,   [6] remote command execution ............ THIS FILE READ VIA RSHELL
+2026-11-23T04:53:08.603Z,netscan/C2,
+2026-11-23T04:53:08.603Z,netscan/C2,#####################################################################
+2026-11-23T04:53:08.603Z,netscan/C2,# 																	#
