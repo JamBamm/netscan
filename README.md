@@ -45,25 +45,42 @@ There is also a generated events.log and shells.log that delete after close and 
 
 ## main commands to run
 
+
 docker compose up -d 
 
+
 optional
+
 	docker compose exec C2 netstat -ltn
 
+
 run the worm on the scanner (inital machine)
+
 	docker compose exec scanner sh -c "AP_TEST_FILE=./sample_iw.txt sh ./scan.sh 2>&1 | tee /proc/1/fd/1"
+	
 		...wait 45s... or so or open a new terminal
+
 	
 interact with the reverse shell	
+
 	docker compose exec C2 sh /work/RShellTerminal.sh
+	
 		...type commands at bot>...like
+		
 		bot> hostname
+		
 		bot> id
+		
 		bot> uname -a
+		
 		bot> ls -la /home/flags/
+		
 		bot> cat /home/flags/SuccesfulRShell.txt
+		
+
 	
 when done	
 	docker compose down -v
+
 
 
